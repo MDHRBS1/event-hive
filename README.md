@@ -4,9 +4,8 @@ Event Hive is a REST API for managing events and ticket bookings. It is built wi
 
 ## Project links
 
-- **Live API:** _Add the deployed API URL here._
-- **Interview video:** _Add the interview video URL here._
-- **Postman Url:** https://shariful-islam-2062.postman.co/workspace/Azhar-Mahmud-Workspace~f4d8142b-6c42-4d03-8827-d67c7c407e0a/collection/39434732-6516d56a-42ed-4866-9721-cfb1ab0924dc?action=share&creator=39434732
+- **Live Link:** https://event-hive-seven-xi.vercel.app
+
 
 
 
